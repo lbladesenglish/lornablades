@@ -40,6 +40,30 @@ boxShadow:{soft:'0 10px 30px rgba(0,0,0,.06)'}
 <style>
 html{scroll-behavior:smooth}
 .chip{display:inline-flex;align-items:center;border-radius:9999px;padding:.35rem .9rem}
+html{scroll-padding-top:5rem}
+.intro{max-width:72rem;margin:auto;padding:clamp(2rem,5vw,4.5rem) 1rem;display:grid;grid-template-columns:1.55fr 1fr;gap:5%;align-items:center}
+.intro-photo{width:100%;max-width:25rem;justify-self:end;border-radius:1.5rem;box-shadow:0 12px 30px #1f293712}
+.intro-label{color:#2f6f5e;text-transform:uppercase;font-size:.81rem;font-weight:700;letter-spacing:.16em}
+.intro h1{font:600 clamp(3rem,5vw,3.95rem)/1.1 'Playfair Display',Georgia,serif;letter-spacing:-.025em;margin:1.25rem 0;text-wrap:balance}
+.intro h1 em{color:#2f6f5e}
+.intro-copy{font-size:1.2rem;line-height:1.55;color:#46514f;max-width:34rem;text-wrap:pretty}
+.intro-links{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:2rem}
+.intro-links a{padding:.8rem 1.25rem;border-radius:.75rem;font-weight:600;color:#2f6f5e;border:1px solid #2f6f5e70}
+.intro-links a:first-child,.intro-links a:hover{background:#2f6f5e;color:white}
+.intro-links a:first-child:hover{background:#245749}
+@media(max-width:899px){
+.intro{grid-template-columns:1fr;text-align:center;gap:1.25rem;max-width:38rem}
+.intro-photo{grid-row:1;width:8.5rem;height:8.5rem;object-fit:cover;object-position:50% 20%;border-radius:50%;justify-self:center}
+.intro h1{font-size:clamp(2.1rem,9vw,3.25rem);margin:1rem 0}
+.intro-label{font-size:.72rem;text-wrap:balance}
+.intro-copy{font-size:1.08rem;margin:auto}
+.intro-links{justify-content:center;margin-top:1.4rem}
+}
+@media(max-width:520px){
+.intro-links{flex-direction:column;align-items:center;gap:.5rem}
+.intro-links a{width:min(100%,16rem)}
+header a{font-size:.85rem}
+}
 </style>
 
 </head>
@@ -57,15 +81,14 @@ html{scroll-behavior:smooth}
 <span class="font-bold tracking-wide uppercase">Lorna Blades</span>
 </a>
 
-<nav class="hidden md:flex gap-6 text-sm text-black/70">
+<nav class="hidden lg:flex gap-6 text-sm text-black/70">
 <a href="#services" class="hover:text-brand-green">Programmes</a>
 <a href="#about" class="hover:text-brand-green">About</a>
-<a href="#booking" class="hover:text-brand-green">Book</a>
 <a href="#testimonials" class="hover:text-brand-green">Testimonials</a>
 <a href="#contact" class="hover:text-brand-green">Contact</a>
 </nav>
 
-<a href="#booking" class="ml-4 rounded-xl bg-brand-green text-white px-4 py-2 font-semibold shadow-soft">Introductory call</a>
+<a href="#booking" class="ml-4 rounded-xl bg-brand-green text-white px-4 py-2 font-semibold shadow-soft">Free call</a>
 
 </div>
 
@@ -74,54 +97,17 @@ html{scroll-behavior:smooth}
 
 <!-- HERO -->
 
-<section id="top" class="py-20 sm:py-24">
-
-<div class="mx-auto max-w-6xl px-4 text-center">
-
-<p class="text-sm tracking-[0.28em] uppercase text-brand-green/80">
-Communication & Business English Coaching
-</p>
-
-<h1 class="mt-6 font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[1.05]">
-Achieve clarity, confidence, <span class="italic">and results</span>
-</h1>
-
-<p class="mt-8 text-lg sm:text-xl text-black/60 max-w-3xl mx-auto">
-Personalised English language and communication coaching for professionals.
-</p>
-
-<div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-
-<a href="#booking"
-class="rounded-xl bg-brand-green px-7 py-3 font-semibold text-white shadow-soft">
-Arrange a free introductory call
-</a>
-
-<a href="#services"
-class="rounded-xl border border-brand-green/35 px-7 py-3 font-semibold">
-Explore Programmes
-</a>
-
-</div>
-
-<div class="mt-14 flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-black/55">
-
-<span class="flex items-center gap-2">
-<span class="h-2 w-2 rounded-full bg-brand-green"></span> Coaching
-</span>
-
-<span class="flex items-center gap-2">
-<span class="h-2 w-2 rounded-full bg-brand-green"></span> Diagnostics
-</span>
-
-<span class="flex items-center gap-2">
-<span class="h-2 w-2 rounded-full bg-brand-green"></span> Preparation
-</span>
-
-</div>
-
-</div>
-
+<section id="top" class="intro">
+  <div>
+    <p class="intro-label">Business English &amp; Communication Coaching</p>
+    <h1>Express yourself with <em>confidence</em> in English.</h1>
+    <p class="intro-copy">I’m Lorna, a British English teacher and communication coach. I help professionals communicate more clearly, feel more confident and develop the English skills they need for work and everyday life.</p>
+    <div class="intro-links">
+      <a href="#services">Explore programmes</a>
+      <a href="#booking">Free introductory call</a>
+    </div>
+  </div>
+  <img class="intro-photo" src="image.png?v=2" alt="Lorna Blades" fetchpriority="high">
 </section>
 
 
@@ -136,7 +122,7 @@ Explore Programmes
 <section id="approach" class="py-16 border-t border-black/5"><div class="mx-auto max-w-6xl px-4"><h2 class="text-3xl font-serif font-semibold text-center">My approach</h2><p class="mt-3 text-black/60 text-center">Structured learning, personalised to you.</p><div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"><article class="rounded-2xl bg-white border border-black/5 p-6 text-center"><div class="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-brand-green/10 text-brand-green font-semibold">01</div><h3 class="mt-4 text-lg font-semibold">Understand</h3><p class="mt-2 text-black/60">Discuss your goals and communication challenges.</p></article><article class="rounded-2xl bg-white border border-black/5 p-6 text-center"><div class="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-brand-green/10 text-brand-green font-semibold">02</div><h3 class="mt-4 text-lg font-semibold">Assess</h3><p class="mt-2 text-black/60">Identify your strengths and areas for development.</p></article><article class="rounded-2xl bg-white border border-black/5 p-6 text-center"><div class="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-brand-green/10 text-brand-green font-semibold">03</div><h3 class="mt-4 text-lg font-semibold">Develop</h3><p class="mt-2 text-black/60">Work on your skills through a personalised learning plan.</p></article><article class="rounded-2xl bg-white border border-black/5 p-6 text-center"><div class="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-brand-green/10 text-brand-green font-semibold">04</div><h3 class="mt-4 text-lg font-semibold">Review</h3><p class="mt-2 text-black/60">Reflect on your progress and adapt your next steps.</p></article></div></div></section>
 <!-- ABOUT -->
 
-<section id="about" class="py-16 bg-white/70 border-y border-black/5"><div class="mx-auto max-w-6xl px-4 grid md:grid-cols-2 gap-10 items-start"><img src="image.png?v=2" alt="Lorna Blades" class="rounded-2xl shadow-soft w-full"><div><h2 class="text-3xl font-serif font-semibold">A little about me</h2><p class="mt-4 text-black/70">I originally planned to pursue a career in marketing in London, combining my interests in creativity and communication. However, during a backpacking trip to Canada, I discovered how much I enjoyed connecting with people from different cultures and helping them communicate across language barriers.</p><p class="mt-4 text-black/70">This led me to a career in English teaching, working with adult learners and professionals in Spain, Canada and New Zealand. These experiences gave me a deeper understanding of the challenges people face when communicating in another language.</p><p class="mt-4 text-black/70">Since moving my teaching online, I've specialised in working one-to-one with professionals, including those at companies such as Meta, Slack and Indeed, from technical specialists to senior leaders.</p><p class="mt-4 text-black/70">What I enjoy most about my work is getting to know each individual, understanding what holds them back and finding practical ways to help them become more effective and confident communicators.</p><p class="mt-5 text-sm font-semibold text-brand-green">Over 10 years of teaching experience · BA English · CELTA · DELTA Modules 1 and 3</p></div></div></section>
+<section id="about" class="py-16 bg-white/70 border-y border-black/5"><div class="mx-auto max-w-3xl px-4"><div><h2 class="text-3xl font-serif font-semibold">A little about me</h2><p class="mt-4 text-black/70">I originally planned to pursue a career in marketing in London, combining my interests in creativity and communication. However, during a backpacking trip to Canada, I discovered how much I enjoyed connecting with people from different cultures and helping them communicate across language barriers.</p><p class="mt-4 text-black/70">This led me to a career in English teaching, working with adult learners and professionals in Spain, Canada and New Zealand. These experiences gave me a deeper understanding of the challenges people face when communicating in another language.</p><p class="mt-4 text-black/70">Since moving my teaching online, I've specialised in working one-to-one with professionals, including those at companies such as Meta, Slack and Indeed, from technical specialists to senior leaders.</p><p class="mt-4 text-black/70">What I enjoy most about my work is getting to know each individual, understanding what holds them back and finding practical ways to help them become more effective and confident communicators.</p><p class="mt-5 text-sm font-semibold text-brand-green">Over 10 years of teaching experience · BA English · CELTA · DELTA Modules 1 and 3</p></div></div></section>
 
 
 
